@@ -369,6 +369,7 @@ FIRST(Factor) = ?
 FIRST(Term)   = ?
 FIRST(Expr)   = ?
 FIRST(Expr')  = ?
+FIRST(Term')  = ?
 ```
 
 <details>
@@ -390,6 +391,7 @@ FIRST(Term')  = { '*', '/', ε }
 FOLLOW(Expr)   = ?
 FOLLOW(Expr')  = ?
 FOLLOW(Term)   = ?
+FOLLOW(Term')  = ?
 FOLLOW(Factor) = ?
 ```
 
